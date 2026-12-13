@@ -3,30 +3,30 @@
     "pipeline": "baseline_gamma_0.0",
     "ndcg_at_10": 0.7995,
     "mst_js_divergence": 0.4908,
-    "p95_latency_ms": 1.13
+    "p95_latency_ms": 1.15
   },
   {
     "pipeline": "vesper_gamma_0.0",
     "ndcg_at_10": 0.8674,
     "mst_js_divergence": 0.4812,
-    "p95_latency_ms": 1.49
+    "p95_latency_ms": 1.32
   },
   {
     "pipeline": "vesper_gamma_0.2",
     "ndcg_at_10": 0.8667,
     "mst_js_divergence": 0.4639,
-    "p95_latency_ms": 1.35
+    "p95_latency_ms": 1.23
   },
   {
     "pipeline": "vesper_gamma_0.4",
     "ndcg_at_10": 0.8744,
     "mst_js_divergence": 0.463,
-    "p95_latency_ms": 1.35
+    "p95_latency_ms": 1.27
   },
   {
     "pipeline": "vesper_gamma_0.6",
     "ndcg_at_10": 0.8607,
     "mst_js_divergence": 0.4864,
-    "p95_latency_ms": 1.3
+    "p95_latency_ms": 1.22
   }
 ]
