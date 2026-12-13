@@ -1,0 +1,32 @@
+[project]
+name = "vesper"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "KamalasankariS", email = "iamkamalamskls@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "datasets>=5.2.0",
+    "faiss-cpu>=1.16.1",
+    "matplotlib>=3.11.2",
+    "numpy>=2.5.5",
+    "open-clip-torch>=4.3.0",
+    "opencv-python-headless>=5.1.0.95",
+    "pandas>=3.1.2",
+    "pillow>=13.0.0",
+    "scikit-learn>=1.10.0",
+    "scipy>=1.18.1",
+    "timm>=1.0.32",
+    "torch>=2.15.0",
+    "torchvision>=0.29.2",
+    "tqdm>=4.70.1",
+]
+
+[project.scripts]
+vesper = "inclusive_pin:main"
+
+[build-system]
+requires = ["uv_build>=0.12.12,<0.13.0"]
+build-backend = "uv_build"

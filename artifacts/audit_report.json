@@ -1,0 +1,26 @@
+[
+  {
+    "cohort":"mst_1_3",
+    "count":149,
+    "share_pct":4.86,
+    "mean_spread":1.2129,
+    "mean_luminance":229.95,
+    "low_light_pct":0.0
+  },
+  {
+    "cohort":"mst_4_6",
+    "count":2276,
+    "share_pct":74.31,
+    "mean_spread":0.9411,
+    "mean_luminance":210.27,
+    "low_light_pct":0.0
+  },
+  {
+    "cohort":"mst_7_10",
+    "count":638,
+    "share_pct":20.83,
+    "mean_spread":0.6643,
+    "mean_luminance":210.62,
+    "low_light_pct":0.0
+  }
+]

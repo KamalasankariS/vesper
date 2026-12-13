@@ -1,0 +1,10 @@
+{
+  "baseline": {
+    "mst_7_10_share_at_200_pct": 25.43,
+    "starvation_rate_pct": 0.0
+  },
+  "vesper": {
+    "mst_7_10_share_at_200_pct": 33.34,
+    "starvation_rate_pct": 0.0
+  }
+}
